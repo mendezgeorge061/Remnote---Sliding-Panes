@@ -2,8 +2,8 @@
   "manifestVersion": 1,
   "id": "sliding-book-spine-panes",
   "name": "Sliding Book-Spine Panes",
-  "author": "Custom Editorial",
-  "repoUrl": "https://github.com/remnote/remnote-sliding-panes",
+  "author": "mendezgeorge061",
+  "repoUrl": "https://github.com/mendezgeorge061/Remnote---Sliding-Panes",
   "version": {
     "major": 1,
     "minor": 0,
@@ -11,7 +11,7 @@
   },
   "theme": [],
   "enableOnMobile": false,
-  "description": "Obsidian Stacked Tabs / Andy Matuschak Sliding Panes for RemNote split panes, with vertical book-spine headers that automatically inherit your active Custom CSS theme (Kinfolk, NatGeo, Light & Dark).",
+  "description": "Obsidian Stacked Tabs / Andy Matuschak Sliding Panes for RemNote, with tactile vertical book-spine headers that inherit your active theme (Light & Dark). Built with the help of Gemini.",
   "requestNative": false,
   "requiredScopes": [
     {
