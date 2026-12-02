@@ -1,4 +1,4 @@
-# Sliding Book-Spine Panes for RemNote
+# Sliding Panes for RemNote
 
 Brings **Obsidian Stacked Tabs / Andy Matuschak's Sliding Panes** to RemNote (`Shift + Click` any document or link to stack panes side-by-side).
 
