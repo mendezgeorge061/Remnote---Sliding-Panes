@@ -24,7 +24,7 @@ Brings **Obsidian Stacked Tabs / Andy Matuschak's Sliding Panes** to RemNote (`S
 - `Alt + Shift + S`: Toggle Sliding Book-Spine Panes On / Off
 
 ## Settings
-Customize everything in **Settings → Plugins → Sliding Book-Spine Panes**:
+Customize everything in **Settings → Plugins → Sliding Panes**:
 - **Enable Sliding Book-Spine Panes**
 - **Book Spine Width (px)** (`28` to `60` px)
 - **Show Active Spine Headers**
